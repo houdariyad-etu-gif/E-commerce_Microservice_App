@@ -184,7 +184,3 @@ La requête passe par la Gateway (`:8888`), qui résout `BILLING-SERVICE` via Eu
 - Arrêt de `inventory-service` : produits par défaut `name=null, price=0, quantity=0` (HTTP 200).
 
 ---
-
-## Auteur
-
-**Houda Riyad** — ENSET Mohammedia, S3 — Systèmes Parallèles et Distribués.
